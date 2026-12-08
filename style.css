@@ -1,0 +1,40 @@
+@font-face {
+  font-family: "TheJamsil5Bold";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil5Bold.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "NanumSquareNeo-Variable";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_11-01@1.0/NanumSquareNeo-Variable.woff2")
+    format("woff2");
+}
+
+body {
+  font-family: "NanumSquareNeo-Variable";
+}
+h1 {
+  font-family: "TheJamsil5Bold";
+  color: blue;
+}
+p {
+  font-size: 16px;
+}
+footer {
+  text-align: center;
+  font-size: 14px;
+}
+
+.point {
+  color: blue;
+  font-weight: bold;
+}
+
+#box {
+  border: 1px solid black;
+  padding: 10px;
+  width: 350px;
+}
+
+a:hover {
+  color: red;
+}
